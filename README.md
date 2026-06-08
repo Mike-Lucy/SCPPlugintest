@@ -1,1 +1,2 @@
-# SCPPlugintest
+# TestingPluginsSCPSL
+Pouze pro testování.
